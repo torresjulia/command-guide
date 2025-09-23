@@ -12,7 +12,7 @@ export default function Terminal() {
   const [history, setHistory] = useState<string[]>(initialHistory);
 
   const handleCommand = () => {
-    const command = inputValue.trim();
+    const command = inputValue.trim().toLowerCase();
 
     if (command === "cls") {
       clearHistory();
